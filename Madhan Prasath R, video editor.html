@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Madhan Prasath R — Video Editor</title>
+<meta name="description" content="Portfolio of Madhan Prasath R, video editor — selected Instagram reels, editing experience, tools and contact.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230B0C0A'/%3E%3Crect x='4' y='4' width='8' height='8' fill='%2300E676'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0C0A;
+  --panel:#10120E;
+  --panel-2:#151812;
+  --ink:#E8EAE3;
+  --body:#C9CEC4;
+  --dim:#969C92;
+  --faint:#6E746A;
+  --line:#22261F;
+  --line-2:#363B32;
+  --signal:#00E676;
+  --black:#050605;
+  color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+body,h1,h2,h3,p,figure,blockquote,ol,ul{margin:0}
+ol,ul{padding:0;list-style:none}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font:400 14.5px/1.7 "IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+::selection{background:var(--signal);color:var(--black)}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--signal)}
+button{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--signal);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{width:min(1120px,calc(100% - 48px));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;padding:10px 14px;background:var(--signal);color:var(--black);font-weight:600;text-decoration:none}
+.skip:focus{left:12px}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:56px}
+.brand{display:inline-flex;align-items:baseline;gap:10px;font:700 12px/1.2 "JetBrains Mono",monospace;letter-spacing:-.01em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.brand span{font-weight:500;color:var(--dim);font-size:10.5px;letter-spacing:.1em}
+.bar nav{display:flex;align-items:center;gap:24px}
+.bar nav a{font:500 11px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);text-decoration:none;padding:6px 0}
+.bar nav a:hover{color:var(--signal)}
+
+/* ---------- hero ---------- */
+.hero{padding:78px 0 58px}
+.status{display:inline-flex;align-items:center;gap:10px;font:500 11px/1.4 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.status::before{content:"";width:8px;height:8px;background:var(--signal);flex:none}
+h1{
+  font:800 clamp(2.9rem,10.6vw,8.8rem)/.9 "JetBrains Mono",monospace;
+  letter-spacing:-.065em;
+  text-transform:uppercase;
+  margin:22px 0 32px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px 48px;align-items:end}
+.lede{font-size:clamp(1rem,1.5vw,1.125rem);line-height:1.7;color:var(--body);max-width:54ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:13px 18px;
+  border:1px solid var(--line-2);
+  background:transparent;
+  color:var(--ink);
+  font:500 11px/1 "IBM Plex Mono",monospace;
+  letter-spacing:.12em;text-transform:uppercase;text-decoration:none;
+  cursor:pointer;border-radius:0;
+  touch-action:manipulation;
+  transition:background .15s,border-color .15s,color .15s;
+}
+.btn:hover{border-color:var(--signal);color:var(--signal)}
+.btn.solid{background:var(--signal);border-color:var(--signal);color:var(--black);font-weight:600}
+.btn.solid:hover{background:transparent;color:var(--signal)}
+
+@media (prefers-reduced-motion:no-preference){
+  .status,.hero h1,.hero-grid{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero h1{animation-delay:.05s}
+  .hero-grid{animation-delay:.12s}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}}
+}
+
+/* ---------- marquee ---------- */
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 calc(50% - 50vw);padding:13px 0}
+.marquee-track{display:flex;width:max-content;animation:slide 30s linear infinite}
+.marquee-group{display:flex;align-items:center;gap:28px;padding-right:28px;white-space:nowrap;font:800 clamp(1.35rem,3vw,2.2rem)/1 "JetBrains Mono",monospace;letter-spacing:-.04em;text-transform:uppercase}
+.marquee-group .slash{color:var(--signal);font-weight:500}
+@keyframes slide{to{transform:translateX(-50%)}}
+.paused .marquee-track{animation-play-state:paused}
+
+/* ---------- sections ---------- */
+.sec{padding-top:88px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px 32px;flex-wrap:wrap;border-top:1px solid var(--line-2);padding-top:14px;margin-bottom:30px}
+.sec-num{font:500 11px/1.4 "IBM Plex Mono",monospace;letter-spacing:.16em;color:var(--signal);text-transform:uppercase}
+h2{font:800 clamp(1.9rem,4.8vw,3.2rem)/1 "JetBrains Mono",monospace;letter-spacing:-.05em;text-transform:uppercase;margin-top:10px}
+.sec-note{max-width:48ch;font-size:12px;line-height:1.7;color:var(--dim);text-align:right}
+.sec-side{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.mini-btn{border:1px solid var(--line-2);background:none;color:var(--dim);padding:8px 10px;font:500 10px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;border-radius:0;touch-action:manipulation}
+.mini-btn:hover,.mini-btn[aria-pressed=true]{border-color:var(--signal);color:var(--signal)}
+
+/* ---------- 3D timeline ---------- */
+#stage{perspective:1200px;padding:20px 0 46px;touch-action:pan-y}
+#rig{position:relative;transform-style:preserve-3d;transform:rotateX(36deg) rotateZ(-5deg);transform-origin:50% 55%;will-change:transform}
+.track{display:flex;gap:8px;height:78px;margin-bottom:10px;transform-style:preserve-3d}
+.clip{
+  flex:1 1 0;min-width:0;
+  display:flex;flex-direction:column;justify-content:space-between;gap:6px;
+  padding:10px 10px 9px;
+  text-align:left;
+  background:var(--panel);
+  border:1px solid var(--line-2);
+  border-radius:0;
+  color:var(--ink);
+  cursor:pointer;
+  touch-action:manipulation;
+  transform:translateZ(var(--z,0px));
+  transition:transform .28s cubic-bezier(.2,.9,.25,1.1),background .15s,border-color .15s;
+}
+.clip:hover{border-color:var(--ink);background:var(--panel-2)}
+.clip[aria-pressed=true]{transform:translateZ(64px);border-color:var(--signal);background:#0D1B12}
+.clip .d{font:500 10px/1.2 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.clip[aria-pressed=true] .d{color:var(--signal)}
+.clip .t{font:500 11.5px/1.35 "IBM Plex Mono",monospace;color:var(--ink);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+#head{position:absolute;top:-16px;bottom:-2px;left:0;width:1px;background:var(--signal);transform:translateZ(84px);pointer-events:none;will-change:left}
+#head::before{content:"";position:absolute;left:-4px;top:-2px;width:9px;height:9px;background:var(--signal)}
+
+/* ---------- preview console ---------- */
+.console{display:grid;grid-template-columns:minmax(0,280px) 1fr;border:1px solid var(--line-2);background:var(--panel);margin-top:8px}
+.monitor{display:flex;flex-direction:column;border-right:1px solid var(--line-2);background:var(--black);min-width:0}
+.monitor a{display:block;overflow:hidden;background:var(--black)}
+.monitor img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.monitor img.swap{animation:swap .32s ease-out}
+@keyframes swap{from{opacity:.25}}
+.monitor-bar{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line-2);padding:9px 10px;font:500 10px/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);font-variant-numeric:tabular-nums}
+.monitor-bar #tc{color:var(--signal)}
+.readout{padding:26px 28px;display:flex;flex-direction:column;min-width:0}
+.mini{font:500 10.5px/1.5 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.mini b{color:var(--signal);font-weight:500}
+.readout h3{font:700 clamp(1.35rem,2.6vw,2rem)/1.15 "JetBrains Mono",monospace;letter-spacing:-.04em;text-transform:uppercase;margin:13px 0 13px}
+.cap{font-size:13.5px;line-height:1.65;color:var(--body);max-width:64ch;white-space:pre-line;max-height:calc(1.65em * 6);overflow:hidden}
+.audio{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);font-size:12px;line-height:1.6;color:var(--dim)}
+.audio::before{content:"AUDIO / ";color:var(--faint);letter-spacing:.1em}
+.readout-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.date-full{font:500 11px/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.work-foot{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line)}
+.textlink{font:500 11px/1.5 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);text-decoration:none}
+.textlink:hover{color:var(--signal);text-decoration:underline}
+
+/* ---------- experience ---------- */
+.exp{border-top:1px solid var(--line)}
+.exp-row{display:grid;grid-template-columns:minmax(190px,.85fr) minmax(0,1.5fr) auto;gap:10px 32px;align-items:start;padding:24px 0;border-bottom:1px solid var(--line)}
+.exp-row h3{font:700 clamp(1rem,1.8vw,1.2rem)/1.35 "JetBrains Mono",monospace;letter-spacing:-.02em;text-transform:uppercase;transition:color .15s}
+.exp-row:hover h3{color:var(--signal)}
+.exp-row p{color:var(--body);font-size:13.5px;line-height:1.7;max-width:62ch}
+.exp-tag{color:var(--dim)!important;font:500 10.5px/1.5 "IBM Plex Mono",monospace!important;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;padding-top:3px}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px 56px;align-items:start}
+.about-copy p{color:var(--body);font-size:14px;line-height:1.85;max-width:58ch}
+blockquote{margin-top:28px;padding:2px 0 2px 16px;border-left:1px solid var(--signal);font:700 clamp(1.2rem,2.2vw,1.6rem)/1.35 "JetBrains Mono",monospace;letter-spacing:-.03em}
+blockquote cite{display:block;margin-top:8px;font:400 10.5px/1.5 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);font-style:normal}
+.facts{display:grid;gap:28px}
+.fact-label{font:500 10.5px/1.5 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--signal);margin-bottom:9px}
+.fact p{font-size:13.5px;line-height:1.75;color:var(--body)}
+.fact .strong{color:var(--ink);font-weight:500}
+.tool-list{border-top:1px solid var(--line)}
+.tool-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px;color:var(--ink)}
+.tool-list em{font:400 10px/1.5 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);font-style:normal;white-space:nowrap}
+.strengths{margin-top:52px}
+.strength-list{counter-reset:s;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.strength-list li{counter-increment:s;display:flex;gap:10px;align-items:baseline;padding:14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.5;color:var(--body)}
+.strength-list li::before{content:counter(s,decimal-leading-zero);font:500 10px/1.5 "IBM Plex Mono",monospace;color:var(--signal);letter-spacing:.05em}
+
+/* ---------- footer / contact ---------- */
+footer{padding:88px 0 26px}
+.contact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line-2);border-left:1px solid var(--line)}
+.contact-grid a{display:flex;flex-direction:column;gap:9px;padding:22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;transition:background .15s}
+.contact-grid a:hover{background:var(--panel-2);color:var(--ink)}
+.contact-grid a:hover .contact-value{color:var(--signal)}
+.contact-label{font:500 10.5px/1.5 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.contact-value{font:700 clamp(1rem,2.4vw,1.5rem)/1.3 "JetBrains Mono",monospace;letter-spacing:-.03em;overflow-wrap:anywhere}
+.foot-base{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;font:500 10.5px/1.6 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
+
+/* ---------- responsive ---------- */
+@media(max-width:900px){
+  .about-grid{grid-template-columns:1fr;gap:36px}
+  .strength-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:820px){
+  .console{grid-template-columns:1fr}
+  .monitor{border-right:0;border-bottom:1px solid var(--line-2)}
+  .monitor img{height:340px;aspect-ratio:auto;object-position:center 28%}
+  .readout{padding:22px 20px}
+}
+@media(max-width:720px){
+  .wrap{width:calc(100% - 32px)}
+  .brand span{display:none}
+  .bar nav{gap:16px}
+  .bar nav a{font-size:10px;letter-spacing:.08em}
+  .hero{padding:52px 0 40px}
+  h1{margin:16px 0 22px}
+  .hero-grid{grid-template-columns:1fr;gap:22px}
+  .hero-actions{justify-content:flex-start}
+  .sec{padding-top:64px}
+  .sec-head{align-items:flex-start}
+  .sec-note{text-align:left}
+  .sec-side{align-items:flex-start}
+  .track{height:58px;gap:6px;margin-bottom:8px}
+  .clip{padding:8px;justify-content:center}
+  .clip .t{display:none}
+  .clip .d{font-size:9px}
+  #stage{padding:14px 8px 26px}
+  #rig{transform:rotateX(30deg) rotateZ(-3deg)}
+  .exp-row{grid-template-columns:1fr;gap:8px;padding:20px 0}
+  .exp-tag{padding-top:0}
+  .contact-grid{grid-template-columns:1fr}
+  footer{padding-top:64px}
+}
+@media(max-width:580px){
+  .brand{display:none}
+  .bar-in{justify-content:flex-start}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  #rig{transform:none!important}
+  .clip[aria-pressed=true]{transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="#top">Madhan Prasath R <span>/ Video Editor</span></a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section class="hero" aria-label="Introduction">
+    <p class="status">Open to internship roles</p>
+    <h1>Madhan<br>Prasath R</h1>
+    <div class="hero-grid">
+      <p class="lede">Third-year Computer Science and Engineering student who turns ideas into visual stories. I edit short-form videos for Instagram and YouTube, college event recaps and motion graphics — and I’m looking for an internship where I can do more of it.</p>
+      <div class="hero-actions">
+        <a class="btn solid" href="#work">See selected reels</a>
+        <a class="btn" href="https://www.instagram.com/mady_edz" target="_blank" rel="noopener">Instagram @mady_edz</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-group">
+        <span>Reels</span><span class="slash">/</span><span>Shorts</span><span class="slash">/</span><span>College media</span><span class="slash">/</span><span>Motion graphics</span><span class="slash">/</span><span>Cut</span><span class="slash">/</span><span>Pace</span><span class="slash">/</span><span>Sync</span><span class="slash">/</span>
+      </div>
+      <div class="marquee-group">
+        <span>Reels</span><span class="slash">/</span><span>Shorts</span><span class="slash">/</span><span>College media</span><span class="slash">/</span><span>Motion graphics</span><span class="slash">/</span><span>Cut</span><span class="slash">/</span><span>Pace</span><span class="slash">/</span><span>Sync</span><span class="slash">/</span>
+      </div>
+    </div>
+  </div>
+
+  <section id="work" class="sec" aria-labelledby="work-title">
+    <div class="sec-head">
+      <div>
+        <p class="sec-num">01</p>
+        <h2 id="work-title">Selected reels</h2>
+      </div>
+      <div class="sec-side">
+        <p class="sec-note">Ten recent edits from Instagram. Pick a clip to preview it, then open the full reel.</p>
+        <button id="pause" class="mini-btn" type="button" aria-pressed="false">Pause motion</button>
+      </div>
+    </div>
+
+    <div id="stage" aria-label="Reel timeline. Choose a clip to preview it.">
+      <div id="rig">
+        <div class="track">
+          <button class="clip" type="button" data-i="0" aria-pressed="true"><span class="d">14 Dec</span><span class="t">Sita Ramam</span></button>
+          <button class="clip" type="button" data-i="1" aria-pressed="false"><span class="d">13 Dec</span><span class="t">Avengers: Doomsday</span></button>
+          <button class="clip" type="button" data-i="2" aria-pressed="false"><span class="d">05 Dec</span><span class="t">Oru Devathai — Vaamanan</span></button>
+          <button class="clip" type="button" data-i="3" aria-pressed="false"><span class="d">23 Nov</span><span class="t">Spider-Man: BND — Love Edit</span></button>
+        </div>
+        <div class="track">
+          <button class="clip" type="button" data-i="4" aria-pressed="false"><span class="d">14 Nov</span><span class="t">Jailer 2 — Muthuvel Paandian</span></button>
+          <button class="clip" type="button" data-i="5" aria-pressed="false"><span class="d">14 Nov</span><span class="t">Spider-Man: BND — Fan Edit</span></button>
+          <button class="clip" type="button" data-i="6" aria-pressed="false"><span class="d">12 Nov</span><span class="t">Unakke Nizhalaanen — Scene</span></button>
+        </div>
+        <div class="track">
+          <button class="clip" type="button" data-i="7" aria-pressed="false"><span class="d">17 Sep</span><span class="t">Magale</span></button>
+          <button class="clip" type="button" data-i="8" aria-pressed="false"><span class="d">31 Aug</span><span class="t">Still Saves Me</span></button>
+          <button class="clip" type="button" data-i="9" aria-pressed="false"><span class="d">13 Aug</span><span class="t">Avalai Marakkathaan</span></button>
+        </div>
+        <div id="head" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <div class="console">
+      <figure class="monitor">
+        <a id="reelLink" href="https://www.instagram.com/mady_edz/reel/Dg7j14LCucP/" target="_blank" rel="noopener" aria-label="Open Sita Ramam reel on Instagram">
+          <img id="reelImg" src="media/Dg7j14LCucP.jpg" alt="Cover frame from the Instagram reel Sita Ramam, posted 14 December 2026" width="360" height="640">
+        </a>
+        <figcaption class="monitor-bar"><span>9:16 / Reel</span><span id="tc">00:00:00:00</span></figcaption>
+      </figure>
+      <div class="readout" aria-live="polite">
+        <p class="mini">Previewing <b id="reelIndex">01</b> / 10</p>
+        <h3 id="reelTitle">Sita Ramam</h3>
+        <p class="cap" id="reelCaption">Sita Ramam (2022)
+
+Some stories are not just told; they are felt.
+
+Sita Ramam — a timeless tale of love, letters, distance, and destiny. A beautiful reminder that true love can live beyond time and words.</p>
+        <p class="audio" id="reelAudio">Nallai Allai (From "Kaatru Veliyidai") — A.R. Rahman, Chinmayi, Sathya Prakash</p>
+        <div class="readout-foot">
+          <span class="date-full" id="reelDate">14 December 2026</span>
+          <a class="btn solid" id="reelOpen" href="https://www.instagram.com/mady_edz/reel/Dg7j14LCucP/" target="_blank" rel="noopener">Open reel on Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="work-foot">
+      <a class="textlink" href="https://www.instagram.com/mady_edz" target="_blank" rel="noopener">See all posts on Instagram</a>
+      <a class="textlink" href="https://www.youtube.com/@mady_edz" target="_blank" rel="noopener">Watch on YouTube</a>
+    </div>
+  </section>
+
+  <section id="experience" class="sec" aria-labelledby="exp-title">
+    <div class="sec-head">
+      <div>
+        <p class="sec-num">02</p>
+        <h2 id="exp-title">Editing experience</h2>
+      </div>
+      <p class="sec-note">Practical editing work across personal, college and motion graphics projects.</p>
+    </div>
+    <div class="exp">
+      <article class="exp-row">
+        <h3>Personal Reels &amp; Shorts</h3>
+        <p>Edited short-form content for Instagram and YouTube, practising clean cuts, pacing, transitions and music synchronisation.</p>
+        <p class="exp-tag">Instagram / YouTube</p>
+      </article>
+      <article class="exp-row">
+        <h3>College Media Projects</h3>
+        <p>Contributed editing to a department project video and a college event recap.</p>
+        <p class="exp-tag">College</p>
+      </article>
+      <article class="exp-row">
+        <h3>Motion Graphics &amp; DaVinci Resolve</h3>
+        <p>Created a motion graphics post and personal edit, practising animated text, timeline editing, cuts and transitions.</p>
+        <p class="exp-tag">DaVinci Resolve</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="sec" aria-labelledby="about-title">
+    <div class="sec-head">
+      <div>
+        <p class="sec-num">03</p>
+        <h2 id="about-title">About</h2>
+      </div>
+      <p class="sec-note">A quick introduction, where I study, and what I work with.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>I’m a motivated and creative third-year student with an interest in digital media, visual communication and content creation. I enjoy learning new tools, turning ideas into engaging visual stories and working collaboratively. I have practical experience creating short-form videos, college event edits and basic motion graphics, and I’m growing toward producing polished digital content. I’m eager to bring creativity, reliability and a positive learning attitude to an internship.</p>
+        <blockquote>“Don’t think just do.”<cite>@mady_edz — Instagram bio</cite></blockquote>
+      </div>
+      <div class="facts">
+        <div class="fact">
+          <p class="fact-label">Education</p>
+          <p class="strong">Nandha Engineering College, Erode</p>
+          <p>Computer Science and Engineering · 3rd year<br>Expected graduation: 2028</p>
+        </div>
+        <div class="fact">
+          <p class="fact-label">Creative tools</p>
+          <ul class="tool-list">
+            <li><span>DaVinci Resolve</span></li>
+            <li><span>CapCut</span></li>
+            <li><span>Premiere Pro</span><em>currently learning</em></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="strengths">
+      <p class="fact-label">Core skills &amp; creative strengths</p>
+      <ol class="strength-list">
+        <li>Communication</li>
+        <li>Teamwork and collaboration</li>
+        <li>Problem solving</li>
+        <li>Time management</li>
+        <li>Creativity and adaptability</li>
+        <li>Attention to detail</li>
+        <li>Visual storytelling</li>
+        <li>Video editing and pacing</li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="sec-num">04</p>
+        <h2>Let’s edit something.</h2>
+      </div>
+      <p class="sec-note">Open to internship roles. Email is the quickest way to reach me.</p>
+    </div>
+    <div class="contact-grid">
+      <a href="mailto:madhanrajasekar407@gmail.com">
+        <span class="contact-label">Email</span>
+        <strong class="contact-value">madhanrajasekar407@gmail.com</strong>
+      </a>
+      <a href="tel:+917200684455">
+        <span class="contact-label">Phone</span>
+        <strong class="contact-value">+91 72006 84455</strong>
+      </a>
+      <a href="https://www.instagram.com/mady_edz" target="_blank" rel="noopener">
+        <span class="contact-label">Instagram</span>
+        <strong class="contact-value">@mady_edz</strong>
+      </a>
+      <a href="https://www.youtube.com/@mady_edz" target="_blank" rel="noopener">
+        <span class="contact-label">YouTube</span>
+        <strong class="contact-value">@mady_edz</strong>
+      </a>
+    </div>
+    <p class="foot-base"><span>Madhan Prasath R — Video Editor</span><span>© 2026</span></p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var reels = [
+    {
+      slug: 'Dg7j14LCucP', date: '2026-12-14', title: 'Sita Ramam', clip: 'Sita Ramam',
+      caption: 'Sita Ramam (2022)\n\nSome stories are not just told; they are felt.\n\nSita Ramam — a timeless tale of love, letters, distance, and destiny. A beautiful reminder that true love can live beyond time and words.\n\nMovie: Sita Ramam (2022)\nCast: Dulquer Salmaan, Mrunal Thakur\nDirected by: Hanu Raghavapudi\nSong: Nallai Allai',
+      audio: 'Nallai Allai (From "Kaatru Veliyidai") — A.R. Rahman, Chinmayi, Sathya Prakash'
+    },
+    {
+      slug: 'Dg5BXEYinjA', date: '2026-12-13', title: 'Avengers: Doomsday', clip: 'Avengers: Doomsday',
+      caption: 'A new threat. A new destiny. One final battle awaits.\n\nAVENGERS: DOOMSDAY 🔥\n\nDoomsday is loading📈💥',
+      audio: 'FA FA FA (From "O.M: Operation Mole") — Sai Abhyankkar, Thamizh Aadhavan'
+    },
+    {
+      slug: 'DgmNzb6J7M2', date: '2026-12-05', title: 'Oru Devathai — Vaamanan', clip: 'Oru Devathai — Vaamanan',
+      caption: 'Oru Devathai (Vaamanan)\n\nSome moments feel like poetry, and some memories feel like forever. A timeless romantic melody that brings back the beauty of innocent love, unforgettable glances, and emotions that words cannot express.\n\nMovie: Vaamanan (2009)\nSong: Oru Devathai Paarkum\nMusic: Yuvan Shankar Raja\nSinger: Roop Kumar Rathod\nLyrics: Na. Muthukumar',
+      audio: null
+    },
+    {
+      slug: 'DgFSWGniw-6', date: '2026-11-23', title: 'Spider-Man: Brand New Day — Love Edit', clip: 'Spider-Man: BND — Love Edit',
+      caption: 'A story of love, sacrifice, and memories that refuse to fade.\n\nSPIDER-MAN: BRAND NEW DAY (2026)\n\nStarring: Tom Holland, Zendaya, Sadie Sink & Jacob Batalon.\nDirected by: Destin Daniel Cretton.\n\nFollowing the events of Spider-Man: No Way Home, Peter Parker begins a new chapter, living in a world where nobody remembers him. While he continues protecting New York as Spider-Man, the memories and connections he left behind remain a part of his journey.\n\nSome bonds may be forgotten by the world, but never by the heart.\n\nSong: Unakke Nizhalaanen\nEdit: Cinematic Love Edit',
+      audio: 'Unakke Nizhalaanen — Sushin Shyam, Vijaynarain, Sublahshini, Kaber Vasuki'
+    },
+    {
+      slug: 'DfwPRqkC8NZ', date: '2026-11-14', title: 'Jailer 2 — Muthuvel Paandian', clip: 'Jailer 2 — Muthuvel Paandian',
+      caption: 'JAILER 2 (2026) | MUTHUVEL PAANDIAN\n\nA cinematic tribute to the unmatched screen presence of Superstar Rajinikanth.\n\nPower. Presence. Attitude.\nSome characters don’t need an introduction.\n\nMovie: Jailer 2 (2026)\nLead Actor: Superstar Rajinikanth\nDirector: Nelson Dilipkumar\nMusic Director: Anirudh Ravichander\nProduction: Sun Pictures\nCinematography: Vijay Kartik Kannan\nEditor: R. Nirmal\nRelease Date: 15 October 2026\n\nFan-made cinematic edit\nEdited & crafted by: mady_editzz_',
+      audio: 'Scenuke Scene — Sushin Shyam, The Indian Choral Ensemble, Vaasi'
+    },
+    {
+      slug: 'DfuJhqGh8k0', date: '2026-11-14', title: 'Spider-Man: Brand New Day — Fan Edit', clip: 'Spider-Man: BND — Fan Edit',
+      caption: 'Spider-Man: Brand New Day\n\nBrandNewDay ft @abhyankkar musical\n\nA new chapter. A new beginning. The same friendly neighbourhood Spider-Man.\n\nMovie: Spider-Man: Brand New Day\nRelease Date: July 30, 2026 (India)\nWorldwide Release: July 31, 2026\nCast: Tom Holland, Zendaya, Sadie Sink, Jacob Batalon, Jon Bernthal & Mark Ruffalo\nDirector: Destin Daniel Cretton\nStudios: Marvel Studios & Sony Pictures\nGenre: Action / Adventure / Superhero\n\nThe world forgot Peter Parker, but he never forgot them.\n\nA BRAND NEW DAY BEGINS.',
+      audio: null
+    },
+    {
+      slug: 'DfpAcA2CSvN', date: '2026-11-12', title: 'Unakke Nizhalaanen — Scene (2026)', clip: 'Unakke Nizhalaanen — Scene',
+      caption: 'Unakke Nizhalaanen – Scene (2026)\n\nFrom the movie Scene, directed by Jithu Madhavan and starring Suriya, Nazriya Nazim and Naslen, "Unakke Nizhalaanen" is a soulful melody composed by Sushin Shyam, beautifully written by Kaber Vasuki and sung by Vijaynarain and Subhalashini.\n\nThe song captures the beautiful feeling of falling deeply for someone, where love slowly becomes a part of your existence. It speaks about an emotional connection so strong that even in someone’s absence, their presence stays with you like a shadow.\n\nWith its soothing orchestration, heartfelt vocals and poetic expression, the song creates a magical atmosphere that makes you feel every emotion. Sometimes, love isn’t about saying everything; it’s about silently becoming someone’s shadow.',
+      audio: null
+    },
+    {
+      slug: 'DdZGcDkC3ej', date: '2026-09-17', title: 'Magale', clip: 'Magale',
+      caption: '~மகளே ❤️‍🩹🫠\n\n@abhyankkar @actorvijaysethupathi',
+      audio: 'Magale — Sai Abhyankkar, Harini, Karthik Netha'
+    },
+    {
+      slug: 'DctTez3iGrZ', date: '2026-08-31', title: 'Still Saves Me', clip: 'Still Saves Me',
+      caption: 'Still saves me ❤️‍🩹📈\n\n#motivation #ego #selfconfident #viralreels #nevergiveup',
+      audio: 'Bloody Valentine (Instrumental) — Anirudh Ravichander'
+    },
+    {
+      slug: 'Db-7qtoiSGk', date: '2026-08-13', title: 'Avalai Marakkathaan', clip: 'Avalai Marakkathaan',
+      caption: 'Avalai marakkathaan ❤️‍🩹\n\n#reels #reelsinstagram #viralreels #trendingreels #aniruthmusic',
+      audio: null
+    }
+  ];
+
+  var longDate = function (iso) {
+    return new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+      .format(new Date(iso + 'T00:00:00Z'));
+  };
+  reels.forEach(function (r) {
+    r.img = 'media/' + r.slug + '.jpg';
+    r.url = 'https://www.instagram.com/mady_edz/reel/' + r.slug + '/';
+    r.long = longDate(r.date);
+  });
+
+  /* ----- reel selection ----- */
+  var clips = Array.prototype.slice.call(document.querySelectorAll('#rig .clip'));
+  var img = $('reelImg'), link = $('reelLink'), open = $('reelOpen'),
+      title = $('reelTitle'), cap = $('reelCaption'), audio = $('reelAudio'),
+      date = $('reelDate'), index = $('reelIndex');
+  var cur = 0;
+
+  function pad2(n) { return String(Math.floor(n)).padStart(2, '0'); }
+
+  function pick(i, animate) {
+    var r = reels[i];
+    if (!r) return;
+    cur = i;
+    clips.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(+b.dataset.i === i));
+    });
+    img.src = r.img;
+    img.alt = 'Cover frame from the Instagram reel ' + r.title + ', posted ' + r.long;
+    link.href = r.url;
+    link.setAttribute('aria-label', 'Open ' + r.title + ' reel on Instagram');
+    open.href = r.url;
+    title.textContent = r.title;
+    cap.textContent = r.caption;
+    audio.hidden = !r.audio;
+    audio.textContent = r.audio ? r.audio : '';
+    date.textContent = r.long;
+    index.textContent = pad2(i + 1);
+    if (animate && !calm) {
+      img.classList.remove('swap');
+      void img.offsetWidth;
+      img.classList.add('swap');
+    }
+  }
+
+  clips.forEach(function (b) {
+    b.addEventListener('click', function () { pick(+b.dataset.i, true); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!e.target.closest || !e.target.closest('#rig')) return;
+    if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+    var next = (cur + (e.key === 'ArrowRight' ? 1 : reels.length - 1)) % reels.length;
+    pick(next, true);
+    clips[next].focus();
+    e.preventDefault();
+  });
+  pick(0, false);
+  reels.forEach(function (r) { var im = new Image(); im.src = r.img; });
+
+  /* ----- playhead + timecode ----- */
+  var head = $('head'), tc = $('tc');
+  var paused = false, clock = 0, last = 0;
+  var LOOP = 16;
+
+  function drawClock(pos) {
+    head.style.left = (pos * 100).toFixed(3) + '%';
+    var total = pos * LOOP;
+    var s = Math.floor(total);
+    var f = Math.floor((total - s) * 24);
+    tc.textContent = '00:00:' + pad2(s) + ':' + pad2(f);
+  }
+
+  if (calm) {
+    drawClock(0.5);
+  } else {
+    last = performance.now();
+    (function tick(t) {
+      var dt = Math.min(0.1, (t - last) / 1000);
+      last = t;
+      if (!paused) clock = (clock + dt) % LOOP;
+      drawClock(clock / LOOP);
+      window.requestAnimationFrame(tick);
+    })(last);
+  }
+
+  var pauseBtn = $('pause');
+  if (calm) {
+    pauseBtn.hidden = true;
+  } else {
+    pauseBtn.addEventListener('click', function () {
+      paused = !paused;
+      document.body.classList.toggle('paused', paused);
+      pauseBtn.setAttribute('aria-pressed', String(paused));
+      pauseBtn.textContent = paused ? 'Resume motion' : 'Pause motion';
+      if (window.gsap) window.gsap.globalTimeline.paused(paused);
+    });
+  }
+
+  /* ----- 3D timeline motion (progressive enhancement) ----- */
+  var stage = $('stage'), rig = $('rig');
+  if (window.gsap && window.ScrollTrigger && !calm) {
+    window.gsap.registerPlugin(window.ScrollTrigger);
+    var smallScreen = window.matchMedia('(max-width: 720px)').matches;
+    var baseRX = smallScreen ? 30 : 36;
+    var baseRZ = smallScreen ? -3 : -5;
+    var flatRX = smallScreen ? 6 : 9;
+    window.gsap.set(rig, { rotationX: baseRX, rotationZ: baseRZ });
+    window.gsap.from('#rig .track', {
+      opacity: 0, y: 18, duration: .55, stagger: .08, ease: 'power2.out', clearProps: 'all',
+      scrollTrigger: { trigger: stage, start: 'top 88%' }
+    });
+    window.gsap.fromTo(rig,
+      { rotationX: baseRX, scale: 1 },
+      { rotationX: flatRX, scale: 1.02, ease: 'none', immediateRender: false,
+        scrollTrigger: { trigger: stage, start: 'top 35%', end: 'bottom top', scrub: .5 } }
+    );
+    var ry = window.gsap.quickTo(rig, 'rotationY', { duration: .5, ease: 'power2.out' });
+    var rz = window.gsap.quickTo(rig, 'rotationZ', { duration: .5, ease: 'power2.out' });
+    stage.addEventListener('pointermove', function (e) {
+      if (paused || e.pointerType === 'touch') return;
+      var r = stage.getBoundingClientRect();
+      var x = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) - .5;
+      ry(x * 16);
+      rz(baseRZ + x * 4);
+    });
+    stage.addEventListener('pointerleave', function () { ry(0); rz(baseRZ); });
+    window.gsap.utils.toArray('.sec-head').forEach(function (h) {
+      window.gsap.from(h, {
+        opacity: 0, y: 14, duration: .5, ease: 'power2.out',
+        scrollTrigger: { trigger: h, start: 'top 92%' }
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
